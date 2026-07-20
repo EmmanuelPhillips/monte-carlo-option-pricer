@@ -34,5 +34,26 @@ int main() {
     double payoff{std::max(final_stock_price - strike_price, 0.0)};
     total_payoff += payoff;
   }
+
+  double average_payoff{
+      total_payoff /
+      num_of_simulations}; // divide overall payoff to see average payoff from
+                           // all simulations run
+  double option_price{
+      average_payoff *
+      std::exp(-risk_free_rate *
+               time_horizon)}; // discount it to convert the future value back
+                               // to its present value (money in the future is
+                               // worth less than today's money)
+  std::cout << "fair option price for stock at price: " << initial_stock_price
+            << '\n';
+  std::cout << "with strikeprice: " << strike_price << '\n';
+  std::cout << "over time horizon: " << time_horizon << '\n';
+  std::cout << "with risk free rate of: " << risk_free_rate << '\n';
+  std::cout << "and volatility of: " << volatility << '\n';
+  std::cout << '\n';
+  std::cout << option_price;
+  std::cout << '\n';
+
   return 0;
 }
