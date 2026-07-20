@@ -14,6 +14,12 @@ int main() {
   int num_of_simulations{1000000}; // self-explanatory
   double total_payoff{0.0};        // total pay off from all simulations
 
-  std::cout << "Hellow world";
+  std::random_device rd; // random device is an object
+  std::mt19937 gen{
+      rd()}; // generate seed value for this random number generator
+  std::normal_distribution<double> dist{
+      0.0, 1.0}; // constructor to generate nums with mean 0 and stddev 1
+                 //
+
   return 0;
 }
