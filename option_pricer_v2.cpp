@@ -1,3 +1,4 @@
+#include <cmath>
 #include <iostream>
 #include <random>
 
@@ -11,6 +12,7 @@ int main() {
   double risk_free_rate{0.03}; // the theoretical return from an investment with
                                // zero risk of default, this case 3%
   double volatility{0.1};      // the expected price fluctuation
+  double drift{risk_free_rate - (0.5 * (volatility * volatility))};
   int num_of_simulations{1000000}; // self-explanatory
   double total_payoff{0.0};        // total pay off from all simulations
 
@@ -21,5 +23,16 @@ int main() {
       0.0, 1.0}; // constructor to generate nums with mean 0 and stddev 1
                  //
 
+  for (int i{0}; i < num_of_simulations; ++i) {
+    double z{dist(gen)};
+
+    double final_stock_price{
+        initial_stock_price *
+        std::exp(drift * time_horizon +
+                 volatility * std::sqrt(time_horizon) * z)};
+
+    double payoff{std::max(final_stock_price - strike_price, 0.0)};
+    total_payoff += payoff;
+  }
   return 0;
 }
