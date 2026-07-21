@@ -12,5 +12,6 @@ to build a monte carlo pricer for a european call option, to understand how opti
 ## changes next time
 - spend more time upfront on the theory (GBM, drift, risk free rate, volatility, the normal distribution shock) before writing any code
 - attempt this again from scratch with no help, to properly test if i understand it
+---
 ->edit: this is now my second attempt. I had much less struggle, yet still had to rely on looking up the GBM equation in order to implement it. I also didn't really understand discounting to calculate the present value of a future payment. Overall it was much easier this attempt, but will most likely need to revisit this many more times - more from a finance point of view as that is what is holding me back the most.
 
