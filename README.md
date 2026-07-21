@@ -11,5 +11,6 @@ to build a monte carlo pricer for a european call option, to understand how opti
 - i relied on an llm to help me get past being stuck on the GBM formula and loop logic, which i want to avoid next time
 ## changes next time
 - spend more time upfront on the theory (GBM, drift, risk free rate, volatility, the normal distribution shock) before writing any code
-- attempt this again from scratch with no help, to properly test if i understand it \n
+- attempt this again from scratch with no help, to properly test if i understand it 
+---
 ->edit: check v2_attempt branch in order to view my second attempt at this code.
