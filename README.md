@@ -12,3 +12,4 @@ to build a monte carlo pricer for a european call option, to understand how opti
 ## changes next time
 - spend more time upfront on the theory (GBM, drift, risk free rate, volatility, the normal distribution shock) before writing any code
 - attempt this again from scratch with no help, to properly test if i understand it
+->edit: check v2_attempt branch in order to view my second attempt at this code.
